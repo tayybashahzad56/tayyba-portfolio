@@ -22,7 +22,10 @@ Replace email, GitHub and LinkedIn links, fill the case studies, add screenshots
 Font: Inter (OFL). Disclose any AI assistance per your course policy.
 
 ## Documents
-See the `docs/` folder: proposal, requirements, design plan, testing report, AI disclosure and reflection.
+See the `docs/` folder (fillable PDFs): proposal, requirements, design plan, testing report, AI disclosure and reflection.
+
+## Contact form
+Set `FORM_ENDPOINT` in `js/data.js` to your Formspree form URL. While it is empty the form runs in honest demo mode.
 
 ## Deploy (Vercel)
 Static site, no build step. Framework preset: Other. Output directory: `.`

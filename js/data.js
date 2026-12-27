@@ -1,3 +1,5 @@
+// Contact form: paste your Formspree endpoint here, e.g. https://formspree.io/f/abcdwxyz . Leave empty to stay in demo mode.
+const FORM_ENDPOINT="https://formspree.io/f/meakvwny";
 // Edit this file to add projects, skills, roadmap steps and journal entries (NFR-12).
 // Anything marked TODO is something only you know. Replace it with your real details before submitting.
 const SKILLS=[
