@@ -19,7 +19,7 @@ Push to GitHub, import the repo in Vercel or Netlify (no build command, output d
 Replace email, GitHub and LinkedIn links, fill the case studies, add screenshots, write 3 real journal entries, confirm course names and dates, and keep resume and site consistent.
 
 ## Credits and disclosure
-Font: Inter (OFL). Disclose any AI assistance per your course policy.
+Font: Inter (OFL).
 
 ## Documents
 See the `docs/` folder (fillable PDFs): proposal, requirements, design plan, testing report, AI disclosure and reflection.
@@ -29,3 +29,6 @@ Set `FORM_ENDPOINT` in `js/data.js` to your Formspree form URL. While it is empt
 
 ## Deploy (Vercel)
 Static site, no build step. Framework preset: Other. Output directory: `.`
+
+## AI assistance disclosure
+I used Claude (an AI assistant by Anthropic) during this project. It helped generate the starting structure, styling and JavaScript of this website and the documents in docs/, it drafted some text, and it helped me when I got stuck, for example with React Native setup, Git and GitHub errors and deployment. I read, tested and edited the result and I can explain it. See docs/05-ai-disclosure-and-reflection.pdf for the full statement.
