@@ -34,7 +34,7 @@ note.textContent=FORM_ENDPOINT?"Messages from this form are sent to my email thr
 sub.textContent=FORM_ENDPOINT?"Send message":"Open in email app";
 const clearErr=()=>Object.keys(rules).forEach(k=>{$("#e-"+k).textContent="";$("#"+k).setAttribute("aria-invalid","false")});
 f.addEventListener("submit",async e=>{e.preventDefault();const st=$("#status"),ok=Object.keys(rules).map(chk).every(Boolean);
-if(!ok){st.textContent="Please fix the highlighted fields. Your text is kept.";$("[aria-invalid=true]").focus();return}
+if(!ok){const bad=[...f.querySelectorAll("[aria-invalid=true]")];st.textContent="Please fix: "+bad.map(x=>document.querySelector(`label[for="${x.id}"]`).textContent).join(", ")+". Your text is kept.";bad[0].scrollIntoView({block:"center"});bad[0].focus();return}
 if(f.querySelector("[name=_gotcha]").value)return;
 if(!FORM_ENDPOINT){const q=`subject=${encodeURIComponent($("#s").value)}&body=${encodeURIComponent($("#b").value+"\n\nFrom: "+$("#n").value+" ("+$("#m").value+")")}`;
 st.textContent="Demo form: nothing was sent from this page. Your email app should open. If it does not, email "+EMAIL+" directly.";location.href=`mailto:${EMAIL}?${q}`;return}
