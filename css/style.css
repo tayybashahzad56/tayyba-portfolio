@@ -89,3 +89,6 @@ h1{font-size:clamp(2.5rem,6vw,4.8rem)}.w{display:inline-block;white-space:nowrap
 .tw{overflow-x:auto;margin:0 0 22px}.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.95rem}.tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.tbl th{background:var(--soft);font-weight:600}.tbl tr:last-child td{border-bottom:0}.sr{position:absolute;left:-9999px}
 
 html,body{overflow-x:clip}
+
+/* seven links */
+@media(min-width:761px) and (max-width:960px){.top{width:96%;padding-left:16px}nav a{margin-left:11px;font-size:.85rem}nav a:last-child{margin-left:10px;padding:8px 12px}}
