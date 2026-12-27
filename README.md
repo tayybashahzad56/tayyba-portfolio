@@ -15,8 +15,6 @@ Push to GitHub, import the repo in Vercel or Netlify (no build command, output d
 - `js/main.js`: rendering, filter, nav, validation. `css/style.css`: styles.
 - `assets/files/`: resume PDF. `assets/img/`: screenshots.
 
-## Before submitting (search for `TODO`)
-Replace email, GitHub and LinkedIn links, fill the case studies, add screenshots, write 3 real journal entries, confirm course names and dates, and keep resume and site consistent.
 
 ## Credits and disclosure
 Font: Inter (OFL).
