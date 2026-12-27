@@ -30,3 +30,6 @@ Static site, no build step. Framework preset: Other. Output directory: `.`
 
 ## AI assistance disclosure
 I used Claude (an AI assistant by Anthropic) during this project. It helped generate the starting structure, styling and JavaScript of this website and the documents in docs/, it drafted some text, and it helped me when I got stuck, for example with React Native setup, Git and GitHub errors and deployment. I read, tested and edited the result and I can explain it. See docs/05-ai-disclosure-and-reflection.pdf for the full statement.
+
+## Live site
+https://tayyba-portfolio-six.vercel.app/
