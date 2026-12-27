@@ -29,7 +29,7 @@ const EMAIL="tayybashahzad56@gmail.com",f=$("#form");
 const rules={n:v=>v.trim()?"":"Enter your name.",m:v=>!v.trim()?"Enter your email address.":/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?"":"Enter a valid email like name@example.com.",s:v=>v.trim()?"":"Enter a subject.",b:v=>v.trim().length<10?"Write a message of at least 10 characters.":""};
 function chk(k){const el=$("#"+k),m=rules[k](el.value);$("#e-"+k).textContent=m;el.setAttribute("aria-invalid",!!m);return!m}
 Object.keys(rules).forEach(k=>$("#"+k).addEventListener("blur",()=>chk(k)));
-const note=$("#formnote"),sub=f.querySelector("button[type=submit]");
+const note=$("#formnote"),sub=f.querySelector("button[type=submit]")||document.createElement("button");
 note.textContent=FORM_ENDPOINT?"Messages from this form are sent to my email through Formspree. I use your name, email and message only to reply to you.":"Demo mode: this form does not send messages. When you submit, your email app opens with the message filled in. Nothing you type is stored or sent by this site.";
 sub.textContent=FORM_ENDPOINT?"Send message":"Open in email app";
 const clearErr=()=>Object.keys(rules).forEach(k=>{$("#e-"+k).textContent="";$("#"+k).setAttribute("aria-invalid","false")});
